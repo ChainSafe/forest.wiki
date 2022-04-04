@@ -1,1 +1,1 @@
-[[Home]] | [[Team]]
+[[Home]] | [[Progress]] | [[Team]]
