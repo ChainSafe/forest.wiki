@@ -1,1 +1,1 @@
-[[Home]] | [[Progress]] | [[Team]]
+[[Home]] | [[Communications]] | [[Progress]] | [[Team]]
