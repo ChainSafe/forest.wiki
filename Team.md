@@ -10,7 +10,7 @@ Software Engineers:
 - Connor Mullet ([@connormullett](https://github.com/connormullett)) 
 - Joshua Jones ([@jdjaustin](https://github.com/jdjaustin)) 
 - Rostyslav Tyshko ([@tyshko5](https://github.com/tyshko5)) 
-- Shashank ([@sudo-shashank])(https://github.com/sudo-shashank)
+- Shashank ([@sudo-shashank](https://github.com/sudo-shashank))
 
 
 Previous Members: Eric ([@ec2](https://github.com/ec2)), Rahul ([@creativcoder](https://github.com/creativcoder)), and Elizabeth ([@noot](https://github.com/noot))
