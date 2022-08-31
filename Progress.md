@@ -17,7 +17,7 @@ In progress:
 - A more elaborate, user-focused documentation
 
 Future plans:
-- Collect statistics about client versions in the FileCoin network
+- Collect statistics about client versions in the Filecoin network
 - Long-term testing of the Forest node to ensure it can withstand a production environment
 - Improve Forest sync to allow transitioning between network versions (continuous operation)
 - Ability to sync from genesis and provide snapshots
