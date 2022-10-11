@@ -21,4 +21,5 @@
   - Hosted by Lee (Forest TPM) to align on the roadmap, milestones and progress on the Forest client 
   - attendance:  Kaitlin (Governance TPM), Lee (Forest TPM), David H (Forest TL), Lucky (Governance TPM), Kai (Head of Projects at ChainSafe), Afri (Head of Protocol at ChainSafe)  
 
-5. Asynchronous communication happens in the shared channels #fil-chainsafe, #fil-core-devs and #fil-implementers on the Filecoin Slack.
+**5. Asynchronous communication**
+  - some shared channels include #fil-chainsafe, #fil-core-devs and #fil-implementers on the Filecoin Slack.
