@@ -14,6 +14,10 @@ Software Engineers:
 
 The members of the Forest team are also considered a Filecoin Core Dev. Regular representation is provided by Lee Raj & David Himmelstrup. 
 
+Current temporary team members include:
+- Rahul Sharma ([@creativcoder](https://github.com/creativcoder)) 
+- Hailong Mu ([@hanabi1224](https://github.com/hanabi1224))
+
 
 Previous Members: Eric ([@ec2](https://github.com/ec2)), Rahul ([@creativcoder](https://github.com/creativcoder)), and Elizabeth ([@noot](https://github.com/noot))
 
