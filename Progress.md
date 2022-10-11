@@ -1,18 +1,15 @@
 Recently accomplished:
-- Release of Forest-0.3
-- Support for NV16 (Skyr) and the [FVM](https://fvm.filecoin.io/https://fvm.filecoin.io/)
-- More than a dozen typos removed from the documentation
-- Support for exporting snapshots from the command-line
-- Hosting of daily calibnet snapshots
-- Significant refactoring and additional testing after moving code from Forest into the FVM
-- Usability improvements (e.g., better logging, improved error messages)
-- Automated testing of the Forest Docker image
+- Release of Forest-0.4
+- Improved syncing performance by 2x-3x
+- Added checksums to our hosted snapshots
+- Automatically download calibnet and mainnet snapshots as needed
+- Fixed serious bug related to fork resolution
 
 In progress:
+- Command-line interface for sending FIL
 - Daily snapshots for mainnet
 - Sync testing for PRs
 - Debugging and Logging improvements
-- Performance improvements (e.g., parallel header download and processing)
 - Dependency management and removal of monkey-patched libraries
 - A more elaborate, user-focused documentation
 
