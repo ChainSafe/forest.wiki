@@ -6,7 +6,7 @@
 - calls are recorded and shared by the Filecoin Foundation on Youtube
   - e.g., FCD #38 Part 1: https://www.youtube.com/watch?v=YDMQWcbuse0
 
-**2. Protocol-Labs / ChainSafe Engineering Sync (biweekly):**
+**2. Protocol-Labs / ChainSafe Engineering Sync (monthly):**
 - hosted by Lee (Forest TPM at ChainSafe Systems) and David H (Forest TL) 
 - this meeting  is focused on development and engineering needs. This is attended by the ChainSafe's Forest team and representatives from the Filecoin Foundation, Protocol Labs, and the Lotus team. Attendance is as follows: 
   - Forest: David H (Forest TL)
