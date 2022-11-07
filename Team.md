@@ -11,11 +11,9 @@ Software Engineers:
 - Rostyslav Tyshko ([@tyshko5](https://github.com/tyshko5)) 
 - Shashank ([@sudo-shashank](https://github.com/sudo-shashank))
 - Hailong Mu ([@hanabi1224](https://github.com/hanabi1224))
+- Rahul Sharma ([@creativcoder](https://github.com/creativcoder)) 
 
 The members of the Forest team are also considered a Filecoin Core Dev. Regular representation is provided by Lee Raj & David Himmelstrup. 
-
-Current temporary team members include:
-- Rahul Sharma ([@creativcoder](https://github.com/creativcoder)) 
 
 
 Previous Members: Eric ([@ec2](https://github.com/ec2)), Rahul ([@creativcoder](https://github.com/creativcoder)), and Elizabeth ([@noot](https://github.com/noot)), Connor Mullet ([@connormullett](https://github.com/connormullett)) 
