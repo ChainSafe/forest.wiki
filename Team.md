@@ -16,6 +16,6 @@ Software Engineers:
 The members of the Forest team are also considered a Filecoin Core Dev. Regular representation is provided by Lee Raj & David Himmelstrup. 
 
 
-Previous Members: Eric ([@ec2](https://github.com/ec2)), Rahul ([@creativcoder](https://github.com/creativcoder)), and Elizabeth ([@noot](https://github.com/noot)), Connor Mullet ([@connormullett](https://github.com/connormullett)) 
+Previous Members: Eric ([@ec2](https://github.com/ec2)), and Elizabeth ([@noot](https://github.com/noot)), Connor Mullet ([@connormullett](https://github.com/connormullett)) 
 
 A full list of contributors is available at [ChainSafe/forest/graphs/contributors](https://github.com/ChainSafe/forest/graphs/contributors)
