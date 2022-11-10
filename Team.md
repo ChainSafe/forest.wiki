@@ -1,8 +1,6 @@
-Head of Protocol: Afri Schoedon ([@q9f](https://github.com/q9f)) 
-
-Team Lead: David Himmelstrup ([@lemmih](https://github.com/lemmih)) 
-
-Project Manager: Lee Raj ([@lerajk](https://github.com/lerajk))
+Team Coordinators:
+- Technical Lead: David Himmelstrup ([@lemmih](https://github.com/lemmih)) 
+- Project Manager: Lee Raj ([@lerajk](https://github.com/lerajk))
 
 Software Engineers: 
 - Hubert Bugaj ([@LesnyRumcajs](https://github.com/LesnyRumcajs)) 
@@ -13,9 +11,11 @@ Software Engineers:
 - Hailong Mu ([@hanabi1224](https://github.com/hanabi1224))
 - Rahul Sharma ([@creativcoder](https://github.com/creativcoder)) 
 
-The members of the Forest team are also considered a Filecoin Core Dev. Regular representation is provided by Lee Raj & David Himmelstrup. 
+The members of the Forest team are also considered Filecoin Core Devs. Regular representation is provided by Lee and David. 
 
+Engineering Manager:
+- Head of Protocol: Afri Schoedon ([@q9f](https://github.com/q9f)) 
 
-Previous Members: Eric ([@ec2](https://github.com/ec2)), and Elizabeth ([@noot](https://github.com/noot)), Connor Mullet ([@connormullett](https://github.com/connormullett)) 
+Previous Members: Eric ([@ec2](https://github.com/ec2)), Elizabeth ([@noot](https://github.com/noot)), Hunter ([@cryptoquick](https://github.com/cryptoquick)), and Connor ([@connormullett](https://github.com/connormullett)) 
 
-A full list of contributors is available at [ChainSafe/forest/graphs/contributors](https://github.com/ChainSafe/forest/graphs/contributors)
+A full list of contributors is available at [ChainSafe/forest/graphs/contributors](https://github.com/ChainSafe/forest/graphs/contributors).
