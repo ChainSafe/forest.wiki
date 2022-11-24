@@ -24,7 +24,7 @@ The members of the Forest team are also considered Filecoin Core Devs. Regular r
 
 A full list of contributors is available at [ChainSafe/forest/graphs/contributors](https://github.com/ChainSafe/forest/graphs/contributors).
 
-# Potential Hiring Needs:
+# Potential Hiring Needs
 - Forest Protocol Developer  
 - Software Engineer (Testing) 
 - Technical Writer (Documentation, Comms & Marketing) 
