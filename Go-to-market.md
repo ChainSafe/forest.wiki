@@ -18,7 +18,7 @@
 * Bug bounty program
 
 
-## Resources required 
+## Resources Required 
 * ChainSafe for devops and testing infrastructure needs
 * ChainSafe for technical writing and documentation needs
 * Filecoin Foundation for incentivized beta program for Forest 🌲 users
