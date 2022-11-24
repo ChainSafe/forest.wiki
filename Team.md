@@ -1,8 +1,8 @@
-Team Coordinators:
+# Team Coordinators
 - Technical Lead: David Himmelstrup ([@lemmih](https://github.com/lemmih)) 
 - Project Manager: Lee Raj ([@lerajk](https://github.com/lerajk))
 
-Software Engineers: 
+# Forest 🌲 Software Engineering Team 
 - Hubert Bugaj ([@LesnyRumcajs](https://github.com/LesnyRumcajs)) 
 - Guillaume Potier ([@elmattic](https://github.com/elmattic)) 
 - Joshua Jones ([@jdjaustin](https://github.com/jdjaustin)) 
@@ -13,14 +13,18 @@ Software Engineers:
 
 The members of the Forest team are also considered Filecoin Core Devs. Regular representation is provided by Lee and David. 
 
-Engineering Manager:
+# Engineering Manager
 - Head of Protocol: Afri Schoedon ([@q9f](https://github.com/q9f)) 
 
-Previous Members: Eric ([@ec2](https://github.com/ec2)), Elizabeth ([@noot](https://github.com/noot)), Hunter ([@cryptoquick](https://github.com/cryptoquick)), and Connor ([@connormullett](https://github.com/connormullett)) 
+# Previous Members
+- Eric ([@ec2](https://github.com/ec2))
+- Elizabeth ([@noot](https://github.com/noot))
+- Hunter ([@cryptoquick](https://github.com/cryptoquick))
+- Connor ([@connormullett](https://github.com/connormullett)) 
 
 A full list of contributors is available at [ChainSafe/forest/graphs/contributors](https://github.com/ChainSafe/forest/graphs/contributors).
 
-Potential Hiring Needs:
+# Potential Hiring Needs:
 - Forest Protocol Developer  
 - Software Engineer (Testing) 
 - Technical Writer (Documentation, Comms & Marketing) 
