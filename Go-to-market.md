@@ -1,9 +1,9 @@
-# Strategies around Forest 🌲 Beta production version 
+# Forest 🌲 Beta Release
 
 ## Technical Criteria 
 * consensus node synced with the latest version of calibration testnet and mainnet
 * completed feature set for wallet handling, retrieval markets
-* cver 75% test coverage (to be determined) 
+* over 75% test coverage (to be determined) 
 * beta version security audit 
 
 ## Marketing Criteria 
@@ -12,7 +12,18 @@
 
 ## Product Criteria
 * Dedicated website and twitter for Forest (similar to Lodestar) 
-* Dedicated 
+* Improved documentation 
+* Incentivized beta run program (to be determined) 
+* Bug bounty program
+
+
+## Resources required 
+* ChainSafe for devops and testing infrastructure needs
+* ChainSafe for technical writing and documentation needs
+* Filecoin Foundation for incentivized beta program for Forest 🌲 users
+* Protocol Labs for security audit (to be determined) 
+
+
 
 
 
