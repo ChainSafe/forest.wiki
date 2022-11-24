@@ -9,6 +9,7 @@
 ## Marketing Criteria 
 * communication engagement from ChainSafe: twitter announcement, blog post, discord update
 * communication engagement from Protocol Labs / Filecoin Foundation: twitter announcement, cross blog posting, other social media assistance 
+* Forest 🌲 swags
 
 ## Product Criteria
 * Dedicated website and twitter for Forest (similar to Lodestar) 
