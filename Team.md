@@ -19,3 +19,8 @@ Engineering Manager:
 Previous Members: Eric ([@ec2](https://github.com/ec2)), Elizabeth ([@noot](https://github.com/noot)), Hunter ([@cryptoquick](https://github.com/cryptoquick)), and Connor ([@connormullett](https://github.com/connormullett)) 
 
 A full list of contributors is available at [ChainSafe/forest/graphs/contributors](https://github.com/ChainSafe/forest/graphs/contributors).
+
+Potential Hiring Needs:
+- Forest Protocol Developer  
+- Software Engineer (Testing) 
+- Technical Writer (Documentation, Comms & Marketing) 
