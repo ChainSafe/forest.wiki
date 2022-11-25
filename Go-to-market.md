@@ -13,14 +13,14 @@
 
 ## Product Criteria
 * Dedicated website and twitter for Forest (similar to Lodestar) 
-* Improved documentation 
+* Improved documentation with design input 
 * Incentivized beta run program (to be determined) 
 * Bug bounty program
 
 
 ## Resources Required 
 * ChainSafe for devops and testing infrastructure needs
-* ChainSafe for technical writing and documentation needs
+* ChainSafe for technical writing, documentation needs and design 
 * Filecoin Foundation for incentivized beta program for Forest 🌲 users
 * Protocol Labs for security audit (to be determined) 
 
