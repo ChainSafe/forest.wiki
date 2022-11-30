@@ -5,6 +5,7 @@
 * completed feature set for wallet handling, retrieval markets
 * over 75% test coverage (to be determined) 
 * beta version security audit 
+* technical support pipeline 
 
 ## Marketing Criteria 
 * communication engagement from ChainSafe: twitter announcement, blog post, discord update
