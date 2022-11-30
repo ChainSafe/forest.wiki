@@ -16,6 +16,7 @@
 * Improved documentation with design input 
 * Incentivized beta run program (to be determined) 
 * Bug bounty program
+* Developer Evangelism Programs (to be determined) for FVM Development 
 
 
 ## Resources Required 
