@@ -28,3 +28,4 @@ A full list of contributors is available at [ChainSafe/forest/graphs/contributor
 - Forest Protocol Developer  
 - Software Engineer (Testing) 
 - Technical Writer (Documentation, Comms & Marketing) 
+- Reach out to lee@chainsafe.io or david.himmelstrup@chainsafe.io for more information on the roles
