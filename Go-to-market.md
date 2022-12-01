@@ -25,6 +25,7 @@
 * ChainSafe for technical writing, documentation needs and design 
 * Filecoin Foundation for incentivized beta program for Forest 🌲 users
 * Protocol Labs for security audit (to be determined) 
+* _Additional edit to this document - timeline, resource estimates, personals involved, budget, etc_
 
 
 
