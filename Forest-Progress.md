@@ -3,9 +3,9 @@ Recently accomplished:
 - Reduced snapshot loading times by 75%
 - Cut build times in half
 - Increased test coverage from 32% to 69%
+- Command-line interface for sending FIL
 
 In progress:
-- Command-line interface for sending FIL
 - Daily snapshots for mainnet
 - Sync testing for PRs
 - Debugging and Logging improvements
