@@ -1,9 +1,8 @@
 Recently accomplished:
-- Release of Forest-0.4
-- Improved syncing performance by 2x-3x
-- Added checksums to our hosted snapshots
-- Automatically download calibnet and mainnet snapshots as needed
-- Fixed serious bug related to fork resolution
+- Release of Forest-0.6
+- Reduced snapshot loading times by 75%
+- Cut build times in half
+- Increased test coverage from 32% to 69%
 
 In progress:
 - Command-line interface for sending FIL
