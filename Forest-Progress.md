@@ -1,5 +1,6 @@
 Recently accomplished:
 - Release of Forest-0.6
+- Moved to Network Version 17
 - Reduced snapshot loading times by 75%
 - Cut build times in half
 - Increased test coverage from 32% to 69%
