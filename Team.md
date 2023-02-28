@@ -6,7 +6,6 @@
 - Hubert Bugaj ([@LesnyRumcajs](https://github.com/LesnyRumcajs)) 
 - Guillaume Potier ([@elmattic](https://github.com/elmattic)) 
 - Joshua Jones ([@jdjaustin](https://github.com/jdjaustin)) 
-- Rostyslav Tyshko ([@tyshko5](https://github.com/tyshko5)) 
 - Shashank ([@sudo-shashank](https://github.com/sudo-shashank))
 - Hailong Mu ([@hanabi1224](https://github.com/hanabi1224))
 - Rahul Sharma ([@creativcoder](https://github.com/creativcoder))
@@ -22,6 +21,7 @@ The members of the Forest team are also considered Filecoin Core Devs. Regular r
 # Previous Members
 - Eric ([@ec2](https://github.com/ec2))
 - Elizabeth ([@noot](https://github.com/noot))
+- Rostyslav Tyshko ([@tyshko5](https://github.com/tyshko5)) 
 
 A full list of contributors is available at [ChainSafe/forest/graphs/contributors](https://github.com/ChainSafe/forest/graphs/contributors).
 
