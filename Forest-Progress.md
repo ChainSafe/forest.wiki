@@ -1,10 +1,8 @@
-Recently accomplished:
-- Release of Forest-0.6
-- Moved to Network Version 17
-- Reduced snapshot loading times by 75%
-- Cut build times in half
-- Increased test coverage from 32% to 69%
-- Command-line interface for sending FIL
+Notable updates( Forest v0.7.0 ):
+- Support for Network Version 18.
+- Automatic database garbage collection.
+- A JavaScript console to interact with Filecoin API.
+- Switched to ParityDb as the default backend for Forest daemon.
 
 In progress:
 - Daily snapshots for mainnet
