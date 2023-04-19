@@ -1,13 +1,14 @@
-Notable updates( Forest v0.7.0 ):
-- Support for Network Version 18.
+Notable updates( Forest v0.7.2 ):
+- Support for Network Version 18, including state migration.
 - Automatic database garbage collection.
 - A JavaScript console to interact with Filecoin API.
 - Switched to ParityDb as the default backend for Forest daemon.
+- Support snapshot compression.
+- Use `latest` tag for stable releases and `edge` for the latest development builds.
+- Sync testing for PRs.
 
 In progress:
 - Daily snapshots for mainnet
-- Sync testing for PRs
-- Debugging and Logging improvements
 - Dependency management and removal of monkey-patched libraries
 - A more elaborate, user-focused documentation
 
