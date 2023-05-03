@@ -2,8 +2,8 @@
 
 ## Technical Criteria 
 * consensus node synced with the latest version of calibration testnet and mainnet
-* completed feature set for wallet handling, retrieval markets
-* over 75% test coverage (to be determined) 
+* completed feature set for wallet handling, mining with lotus miner
+* over 90% test coverage 
 * beta version security audit 
 * technical support pipeline 
 * User experience / design flow for beta group 
