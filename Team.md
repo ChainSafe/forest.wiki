@@ -10,6 +10,7 @@
 - Hailong Mu ([@hanabi1224](https://github.com/hanabi1224))
 - Rahul Sharma ([@creativcoder](https://github.com/creativcoder))
 - Aatif Syed ([@aatifsyed](https://github.com/aatifsyed))
+- Roman Useinov ([@ruseinov](https://github.com/ruseinov))
 
 The members of the Forest team are also considered Filecoin Core Devs. Regular representation is provided by Lee and David. 
 
