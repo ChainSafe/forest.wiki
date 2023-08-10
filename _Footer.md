@@ -1,1 +1,1 @@
-[[Home]] | [[Communications]] | [[Forest Progress]] | [[Team]] | [[Go to market]] | [[Working Groups]]
+[[Home]] | [[Communications]] | [[Forest Progress]] | [[Team]] | [[Go to market]] 
