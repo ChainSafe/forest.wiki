@@ -1,5 +1,3 @@
-# Go to Market 
-
 ## Technical & Product Criteria 
 * A consensus node synced with the latest version of the calibration test net and mainnet
 * Snapshot export and generation feature for calibration test net and mainnet
