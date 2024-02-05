@@ -1,17 +1,15 @@
 # Team Coordinators
 - Technical Lead: David Himmelstrup ([@lemmih](https://github.com/lemmih)) 
-- Project Manager: Lee Raj ([@lerajk](https://github.com/lerajk))
 
 # Forest Protocol-Engineering Team 
 - Hubert Bugaj ([@LesnyRumcajs](https://github.com/LesnyRumcajs)) 
 - Guillaume Potier ([@elmattic](https://github.com/elmattic)) 
-- Joshua Jones ([@jdjaustin](https://github.com/jdjaustin)) 
 - Shashank ([@sudo-shashank](https://github.com/sudo-shashank))
 - Hailong Mu ([@hanabi1224](https://github.com/hanabi1224))
 - Aatif Syed ([@aatifsyed](https://github.com/aatifsyed))
 - Roman Useinov ([@ruseinov](https://github.com/ruseinov))
 
-The members of the Forest team are also considered Filecoin Core Devs. Regular representation is provided by Lee and David. 
+The members of the Forest team are also considered Filecoin Core Devs. Regular representation is provided by David. 
 
 # Forest Blockchain Operations
 - Samuel Arogbonlo ([@samuelarogbonlo](https://github.com/samuelarogbonlo)) 
@@ -24,6 +22,8 @@ The members of the Forest team are also considered Filecoin Core Devs. Regular r
 - Elizabeth ([@noot](https://github.com/noot))
 - Rostyslav Tyshko ([@tyshko5](https://github.com/tyshko5)) 
 - Rahul Sharma ([@creativcoder](https://github.com/creativcoder))
+- Lee Raj ([@lerajk](https://github.com/lerajk))
+- Joshua Jones ([@jdjaustin](https://github.com/jdjaustin)) 
 
 A full list of contributors is available at [ChainSafe/forest/graphs/contributors](https://github.com/ChainSafe/forest/graphs/contributors).
 
@@ -32,4 +32,4 @@ A full list of contributors is available at [ChainSafe/forest/graphs/contributor
 - [System Engineer, Forest/FVM (Rust)](https://chainsafe.github.io/protocol/positions/fvm.html)
 - Software Engineer in Testing/QA
 - Technical Writer/Developer Relations (Documentation & Communication) 
-- Reach out to lee@chainsafe.io or david.himmelstrup@chainsafe.io for more information on the roles
+- Reach out to david.himmelstrup@chainsafe.io for more information on the roles
