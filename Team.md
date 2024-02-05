@@ -26,10 +26,3 @@ The members of the Forest team are also considered Filecoin Core Devs. Regular r
 - Joshua Jones ([@jdjaustin](https://github.com/jdjaustin)) 
 
 A full list of contributors is available at [ChainSafe/forest/graphs/contributors](https://github.com/ChainSafe/forest/graphs/contributors).
-
-# Potential Hiring Needs
-- [Protocol Engineer, Forest/Filecoin (Rust)](https://chainsafe.github.io/protocol/positions/forest.html)
-- [System Engineer, Forest/FVM (Rust)](https://chainsafe.github.io/protocol/positions/fvm.html)
-- Software Engineer in Testing/QA
-- Technical Writer/Developer Relations (Documentation & Communication) 
-- Reach out to david.himmelstrup@chainsafe.io for more information on the roles
