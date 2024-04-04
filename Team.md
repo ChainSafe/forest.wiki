@@ -14,15 +14,13 @@ The members of the Forest team are also considered Filecoin Core Devs. Regular r
 # Forest Blockchain Operations
 - Samuel Arogbonlo ([@samuelarogbonlo](https://github.com/samuelarogbonlo)) 
 
-# Engineering Manager
-- Head of Protocol Engineering and Protocol Program Lead: Afri Schoedon ([@q9f](https://github.com/q9f)) 
-
 # Previous Members
 - Eric ([@ec2](https://github.com/ec2))
 - Elizabeth ([@noot](https://github.com/noot))
 - Rostyslav Tyshko ([@tyshko5](https://github.com/tyshko5)) 
 - Rahul Sharma ([@creativcoder](https://github.com/creativcoder))
 - Lee Raj ([@lerajk](https://github.com/lerajk))
-- Joshua Jones ([@jdjaustin](https://github.com/jdjaustin)) 
+- Joshua Jones ([@jdjaustin](https://github.com/jdjaustin))
+- Afri Schoedon ([@q9f](https://github.com/q9f)) 
 
 A full list of contributors is available at [ChainSafe/forest/graphs/contributors](https://github.com/ChainSafe/forest/graphs/contributors).
