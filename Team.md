@@ -6,7 +6,6 @@
 - Guillaume Potier ([@elmattic](https://github.com/elmattic)) 
 - Shashank ([@sudo-shashank](https://github.com/sudo-shashank))
 - Hailong Mu ([@hanabi1224](https://github.com/hanabi1224))
-- Aatif Syed ([@aatifsyed](https://github.com/aatifsyed))
 - Roman Useinov ([@ruseinov](https://github.com/ruseinov))
 
 The members of the Forest team are also considered Filecoin Core Devs. Regular representation is provided by David and Hubert.
@@ -21,6 +20,7 @@ The members of the Forest team are also considered Filecoin Core Devs. Regular r
 - Rahul Sharma ([@creativcoder](https://github.com/creativcoder))
 - Lee Raj ([@lerajk](https://github.com/lerajk))
 - Joshua Jones ([@jdjaustin](https://github.com/jdjaustin))
-- Afri Schoedon ([@q9f](https://github.com/q9f)) 
+- Afri Schoedon ([@q9f](https://github.com/q9f))
+- Aatif Syed ([@aatifsyed](https://github.com/aatifsyed))
 
 A full list of contributors is available at [ChainSafe/forest/graphs/contributors](https://github.com/ChainSafe/forest/graphs/contributors).
