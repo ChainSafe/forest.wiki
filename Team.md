@@ -10,9 +10,6 @@
 
 The members of the Forest team are also considered Filecoin Core Devs. Regular representation is provided by David and Hubert.
 
-# Forest Blockchain Operations
-- Samuel Arogbonlo ([@samuelarogbonlo](https://github.com/samuelarogbonlo)) 
-
 # Previous Members
 - Eric ([@ec2](https://github.com/ec2))
 - Elizabeth ([@noot](https://github.com/noot))
@@ -21,6 +18,7 @@ The members of the Forest team are also considered Filecoin Core Devs. Regular r
 - Lee Raj ([@lerajk](https://github.com/lerajk))
 - Joshua Jones ([@jdjaustin](https://github.com/jdjaustin))
 - Afri Schoedon ([@q9f](https://github.com/q9f))
+- Samuel Arogbonlo ([@samuelarogbonlo](https://github.com/samuelarogbonlo)) 
 - Aatif Syed ([@aatifsyed](https://github.com/aatifsyed))
 
 A full list of contributors is available at [ChainSafe/forest/graphs/contributors](https://github.com/ChainSafe/forest/graphs/contributors).
