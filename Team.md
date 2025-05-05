@@ -2,14 +2,15 @@
 - Team Lead: Hubert Bugaj ([@LesnyRumcajs](https://github.com/LesnyRumcajs))
 
 # Forest Protocol-Engineering Team 
-- David Himmelstrup ([@lemmih](https://github.com/lemmih)) 
+
 - Guillaume Potier ([@elmattic](https://github.com/elmattic)) 
 - Shashank ([@sudo-shashank](https://github.com/sudo-shashank))
 - Hailong Mu ([@hanabi1224](https://github.com/hanabi1224))
 
-The members of the Forest team are also considered Filecoin Core Devs. Regular representation is provided by David, Hubert and/or Hailong.
+The Forest team members are also considered Filecoin Core Devs. Hubert and/or Hailong provide regular representation.
 
 # Previous Members
+- David Himmelstrup ([@lemmih](https://github.com/lemmih)) 
 - Eric ([@ec2](https://github.com/ec2))
 - Elizabeth ([@noot](https://github.com/noot))
 - Rostyslav Tyshko ([@tyshko5](https://github.com/tyshko5)) 
