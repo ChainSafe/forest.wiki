@@ -7,9 +7,6 @@
 - Hailong Mu ([@hanabi1224](https://github.com/hanabi1224))
 - Aryan Tikarya ([@akaladarshi](https://github.com/akaladarshi))
 
-# DevRel
-- Aleksei Krasnoperov ([@AlexeyKrasnoperov](https://github.com/AlexeyKrasnoperov))
-
 The Forest team members are also considered Filecoin Core Devs. Hubert and/or Hailong provide regular representation.
 
 # Previous Members
@@ -25,5 +22,6 @@ The Forest team members are also considered Filecoin Core Devs. Hubert and/or Ha
 - Samuel Arogbonlo ([@samuelarogbonlo](https://github.com/samuelarogbonlo)) 
 - Aatif Syed ([@aatifsyed](https://github.com/aatifsyed))
 - Roman Useinov ([@ruseinov](https://github.com/ruseinov))
+- Aleksei Krasnoperov ([@AlexeyKrasnoperov](https://github.com/AlexeyKrasnoperov))
 
 A full list of contributors is available at [ChainSafe/forest/graphs/contributors](https://github.com/ChainSafe/forest/graphs/contributors).
