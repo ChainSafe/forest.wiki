@@ -9,8 +9,6 @@
 
 - Eclésio Junior ([@EclesioMeloJunior](https://github.com/EclesioMeloJunior))
 
-The Forest team members are also considered Filecoin Core Devs. Hubert and/or Hailong provide regular representation.
-
 # Previous Members
 - Hailong Mu ([@hanabi1224](https://github.com/hanabi1224))
 - Guillaume Potier ([@elmattic](https://github.com/elmattic)) 
