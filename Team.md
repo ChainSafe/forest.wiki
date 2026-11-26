@@ -3,13 +3,12 @@
 
 # Forest Protocol-Engineering Team 
 
-- Shashank ([@sudo-shashank](https://github.com/sudo-shashank))
-
 - Aryan Tikarya ([@akaladarshi](https://github.com/akaladarshi))
 
 - Eclésio Junior ([@EclesioMeloJunior](https://github.com/EclesioMeloJunior))
 
 # Previous Members
+- Shashank ([@sudo-shashank](https://github.com/sudo-shashank))
 - Hailong Mu ([@hanabi1224](https://github.com/hanabi1224))
 - Guillaume Potier ([@elmattic](https://github.com/elmattic)) 
 - David Himmelstrup ([@lemmih](https://github.com/lemmih)) 
