@@ -7,6 +7,8 @@
 
 - Eclésio Junior ([@EclesioMeloJunior](https://github.com/EclesioMeloJunior))
 
+- Andre ([@llogiq](https://github.com/llogiq))
+
 # Previous Members
 - Shashank ([@sudo-shashank](https://github.com/sudo-shashank))
 - Hailong Mu ([@hanabi1224](https://github.com/hanabi1224))
